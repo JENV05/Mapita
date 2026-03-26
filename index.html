@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💌</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BOTÓN INICIAL -->
+<button class="start-btn" onclick="intentarAbrir()">
+    Abre solo si te dicen <span id="nombreBtn"></span> si no, salte paro
+</button>
+
+<!-- SOBRE -->
+<div class="envelope" id="envelope">
+    <div class="flap"></div>
+
+    <div class="card hidden" id="card">
+        <h1 id="titulo"></h1>
+        <img id="imagen" src="" alt="">
+        <p id="mensaje"></p>
+    </div>
+</div>
+
+<audio id="musica" loop preload="auto" src="./flores.mp3"></audio>
+
+<script src="main.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
